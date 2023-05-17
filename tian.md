@@ -2,12 +2,12 @@
 
 ## **移动宽带要是访问不了麻烦告知**
 
-## ❤ 👉 【地址1】 ：[http://tianfbdzx1.xyz:5](http://tianfbdzx1.xyz:5)
-## ❤ 👉 【地址2】 ：[http://tianfbdzx2.xyz:5](http://tianfbdzx2.xyz:5)
-## ❤ 👉 【地址3】 ：[http://tianfbdzx3.xyz:5](http://tianfbdzx3.xyz:5)
-## ❤ 👉 【地址4】 ：[http://tianfbdzx4.xyz:5](http://tianfbdzx4.xyz:5)
-## ❤ 👉 【地址5】 ：[http://tianfbdzx5.xyz:5](http://tianfbdzx5.xyz:5)
-## ❤ 👉 【地址6】 ：[http://tianfbdzx6.xyz:5](http://tianfbdzx6.xyz:5)
+## ❤ 👉 【地址1】 ：[http://tianfbfb1.xyz:5](http://tianfbfb1.xyz:5)
+## ❤ 👉 【地址2】 ：[http://tianfbfb2.xyz:5](http://tianfbfb2.xyz:5)
+## ❤ 👉 【地址3】 ：[http://tianfbfb3.xyz:5](http://tianfbfb3.xyz:5)
+## ❤ 👉 【地址4】 ：[http://tianfbfb4.xyz:5](http://tianfbfb4.xyz:5)
+## ❤ 👉 【地址5】 ：[http://tianfbfb5.xyz:5](http://tianfbfb5.xyz:5)
+## ❤ 👉 【地址6】 ：[http://tianfbfb6.xyz:5](http://tianfbfb6.xyz:5)
 
 # **重要提醒✨收藏本页面，避免迷路！**
 
