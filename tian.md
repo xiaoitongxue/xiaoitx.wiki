@@ -2,7 +2,7 @@
 
 ## **移动宽带要是访问不了麻烦告知**
 
-## ❤ 👉 【地址1】 ：[http://tianfbaa1.xyz:5](http://tianfbaa1.xyz:5)
+## ❤ 👉 【地址1】 ：[http://tianfbaa2.xyz:5](http://tianfbaa2.xyz:5)
 ## ❤ 👉 【地址2】 ：[http://tianfbaa2.xyz:5](http://tianfbaa2.xyz:5)
 ## ❤ 👉 【地址3】 ：[http://tianfbaa3.xyz:5](http://tianfbaa3.xyz:5)
 ## ❤ 👉 【地址4】 ：[http://tianfbaa4.xyz:5](http://tianfbaa4.xyz:5)
