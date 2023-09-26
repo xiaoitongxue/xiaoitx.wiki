@@ -2,13 +2,13 @@
 
 ## **【移动宽带】要是访问不了麻烦告知**
 
-## **☆☆☆ 更新时间: 2023-09-11 ☆☆☆**
+## **☆☆☆ 更新时间: 2023-09-26 ☆☆☆**
 
-## ❤ 👉 【地址1】 ：[http://tianfbm27.xyz:5](http://tianfbm27.xyz:5)
-## ❤ 👉 【地址2】 ：[http://tianfbe53.xyz:5](http://tianfbe53.xyz:5)
-## ❤ 👉 【地址3】 ：[http://tianfbr89.xyz:5](http://tianfbr89.xyz:5)
-## ❤ 👉 【地址4】 ：[http://tianfbt04.xyz:5](http://tianfbt04.xyz:5)
-## ❤ 👉 【地址5】 ：[http://tianfbx72.xyz:5](http://tianfbx72.xyz:5)
+## ❤ 👉 【地址1】 ：[http://ocdqsr.sbs:6](http://ocdqsr.sbs:6)
+## ❤ 👉 【地址2】 ：[http://lyhjzk.sbs:6](http://lyhjzk.sbs:6)
+## ❤ 👉 【地址3】 ：[http://mmhjid.sbs:6](http://mmhjid.sbs:6)
+## ❤ 👉 【地址4】 ：[http://pfxhrw.sbs:6](http://pfxhrw.sbs:6)
+## ❤ 👉 【地址5】 ：[http://xwxurh.sbs:6](http://xwxurh.sbs:6)
 
 
 # **重要提醒✨收藏本页面，避免迷路！**
