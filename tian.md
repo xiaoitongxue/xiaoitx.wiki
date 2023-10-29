@@ -6,11 +6,11 @@
 
 ## **☆☆☆ 不定时更换 更新时间: 2023-10-13 ☆☆☆**
 
-## ❤ 👉 【地址1】 ：[http://ebmpt.sbs:6](http://ebmpt.sbs:6)
-## ❤ 👉 【地址2】 ：[http://elglt.sbs:6](http://elglt.sbs:6)
-## ❤ 👉 【地址3】 ：[http://vgcnt.sbs:6](http://vgcnt.sbs:6)
-## ❤ 👉 【地址4】 ：[http://wdgat.sbs:6](http://wdgat.sbs:6)
-## ❤ 👉 【地址5】 ：[http://jyzft.sbs:6](http://jyzft.sbs:6)
+## ❤ 👉 【地址1】 ：[http://vmxejh.sbs](http://vmxejh.sbs)
+## ❤ 👉 【地址2】 ：[http://tokoyo.sbs](http://tokoyo.sbs)
+## ❤ 👉 【地址3】 ：[http://vizdqp.sbs](http://vizdqp.sbs)
+## ❤ 👉 【地址4】 ：[http://wlladn.sbs](http://wlladn.sbs)
+## ❤ 👉 【地址5】 ：[http://imiejb.sbs](http://imiejb.sbs)
 
 
 # **重要提醒✨收藏本页面，避免迷路！**
