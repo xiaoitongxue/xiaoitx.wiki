@@ -4,13 +4,13 @@
 
 ## 【移动端或电脑端】网络设置中修改DNS为114.114.114.114在访问任何网址,会有改善噢！
 
-## **☆☆☆ 不定时更换 更新时间: 2023-10-29 ☆☆☆**
+## **☆☆☆ 不定时更换 更新时间: 2023-11-03 ☆☆☆**
 
-## ❤ 👉 【地址1】 ：[http://vmxejh.sbs](http://vmxejh.sbs)
-## ❤ 👉 【地址2】 ：[http://tokoyo.sbs](http://tokoyo.sbs)
-## ❤ 👉 【地址3】 ：[http://vizdqp.sbs](http://vizdqp.sbs)
-## ❤ 👉 【地址4】 ：[http://wlladn.sbs](http://wlladn.sbs)
-## ❤ 👉 【地址5】 ：[http://imiejb.sbs](http://imiejb.sbs)
+## ❤ 👉 【地址1】 ：[http://ohccqr.cfd](http://ohccqr.cfd)
+## ❤ 👉 【地址2】 ：[http://urcoka.cfd](http://urcoka.cfd)
+## ❤ 👉 【地址3】 ：[http://arhcck.cfd](http://arhcck.cfd)
+## ❤ 👉 【地址4】 ：[http://eubsyk.cfd](http://eubsyk.cfd)
+## ❤ 👉 【地址5】 ：[http://zllsjx.cfd](http://zllsjx.cfd)
 
 
 # **重要提醒✨收藏本页面，避免迷路！**
