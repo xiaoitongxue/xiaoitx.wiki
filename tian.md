@@ -5,13 +5,13 @@
 
 ## 【移动端或电脑端】网络设置中修改DNS为114.114.114.114在访问任何网址,会有改善噢！
 
-## **☆☆☆ 不定时更换 更新时间: 2023-11-03 ☆☆☆**
+## **☆☆☆ 不定时更换 更新时间: 2023-11-19 ☆☆☆**
 
-## ❤ 👉 【地址1】 ：[http://ohccqr.cfd](http://ohccqr.cfd)
-## ❤ 👉 【地址2】 ：[http://urcoka.cfd](http://urcoka.cfd)
-## ❤ 👉 【地址3】 ：[http://arhcck.cfd](http://arhcck.cfd)
-## ❤ 👉 【地址4】 ：[http://eubsyk.cfd](http://eubsyk.cfd)
-## ❤ 👉 【地址5】 ：[http://zllsjx.cfd](http://zllsjx.cfd)
+## ❤ 👉 【地址1】 ：[http://ramjwu.cfd](http://ramjwu.cfd)
+## ❤ 👉 【地址2】 ：[http://caczkk.cfd](http://caczkk.cfd)
+## ❤ 👉 【地址3】 ：[http://dwbsjl.cfd](http://dwbsjl.cfd)
+## ❤ 👉 【地址4】 ：[http://ucszjv.cfd](http://ucszjv.cfd)
+## ❤ 👉 【地址5】 ：[http://kwvmhu.cfd](http://kwvmhu.cfd)
 
 ## ❤ 👉 【备用】 ：[http://104.233.243.71:23458](http://104.233.243.71:23458) 【修复了一下】
 
