@@ -7,11 +7,11 @@
 
 ## **☆☆☆ 不定时更换 更新时间: 2023-11-19 ☆☆☆**
 
-## ❤ 👉 【地址1】 ：[http://ramjwu.cfd](http://ramjwu.cfd)
-## ❤ 👉 【地址2】 ：[http://caczkk.cfd](http://caczkk.cfd)
-## ❤ 👉 【地址3】 ：[http://dwbsjl.cfd](http://dwbsjl.cfd)
-## ❤ 👉 【地址4】 ：[http://ucszjv.cfd](http://ucszjv.cfd)
-## ❤ 👉 【地址5】 ：[http://kwvmhu.cfd](http://kwvmhu.cfd)
+## ❤ 👉 【地址1】 ：[http://ramjwu.cfd:6](http://ramjwu.cfd:6)
+## ❤ 👉 【地址2】 ：[http://caczkk.cfd:6](http://caczkk.cfd:6)
+## ❤ 👉 【地址3】 ：[http://dwbsjl.cfd:6](http://dwbsjl.cfd:6)
+## ❤ 👉 【地址4】 ：[http://ucszjv.cfd:6](http://ucszjv.cfd:6)
+## ❤ 👉 【地址5】 ：[http://kwvmhu.cfd:6](http://kwvmhu.cfd:6)
 
 ## ❤ 👉 【备用】 ：[http://104.233.243.71:23458](http://104.233.243.71:23458) 【修复了一下】
 
